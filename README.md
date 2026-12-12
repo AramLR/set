@@ -1,7 +1,29 @@
-# Tauri + SvelteKit + TypeScript
+# Set
 
-This template should help get you started developing with Tauri, SvelteKit and TypeScript in Vite.
+A grades tracker for desktop and Android, built with Tauri.
 
-## Recommended IDE Setup
+> ⚠️ **Status: still in development.**
 
-[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer).
+## Tech stack
+
+- [Tauri](https://tauri.app/) (desktop + Android)
+
+
+## Getting started
+
+### Prerequisites
+
+- Rust (stable)
+- Node.js
+- Tauri prerequisites for your platform
+- Android Studio + SDK/NDK (for Android builds)
+
+### Run in development
+
+1. Clone the project
+2. Install the dependencies with `pnpm install`
+3. Run the command below
+
+```bash
+pnpm run dev
+```
